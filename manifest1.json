@@ -1,0 +1,25 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "Gym Tracker",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "PPLUL",
+  "start_url": "/",
+  "theme_color": "#090b0f",
+  "icons": [
+    {
+      "src": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALQAAAC0CAIAAACyr5FlAAADP0lEQVR42u3dUWoTQRjA8c1klZZSBKHQl75acgHfPYEP3qLXEXoLz+AtLPYaEpJHHwoSNmnczG668+38/k9SWs0Mv34zNiRdXH/42Jy/i8urRuO13azf4F9pgYjY7t6eD0rLxGygjK6kZYKSM+LAokwlw4m0WCDyWomMeq6ubzE5sKhkhCQyjJBxcJBRlY8WC0fMoMlBRp0jJJHBRyYOMmr2keyRcnAYG5UPj0QGH6fhIIMPdw6deOcwNgyPwzjI4MOxohOPFWPD8DA5dOLkMDbUYWByyHMrysbhTNH+yWJyyLGiPBzOFB08WUwOOVYEh8bE4cKh164dJoccK4JDcAgOwSE4BIfgEByCQ4JDcAgOwSE4BIfgEByabW2xj+zTw+/9Dz4/3kff8UDrWtzc3oXYvhkQCbeuFG4He36Odc0NR//dieUj6LpcSBUBx6nfNFGGR9x1mRyCQ3AIDsEhOASH4FDjWdneXf/4sv/BP99+2v3C9zBNsqojH1c5e5gmWRUfIfYwTbUqPsrfQxdSwSE4BIfgEByCQ3AIDsEhOCQ41AR6lf3T09PLH75+z//akhuyrs+/HkwOOVYEh+AQHIJDgkNwCA7BITgEhxpPvPVptVo1ue+i9+9rmxm9m+DuuqZ9RaDJITgEh+AQHIJDcAgOwSE4BIcEh4rA0ef9db2Pccl7mCZcGxmF72Gaam1klL+HbSGzUQXuoQup4BAcgkNwCA7BITgEx+g9P96f9fOty+TQTHH0/6aJMjZCrytF3MdYMuKua3Fze9fEef1xRBZx11UuDjlWBIfgEByCQ3BIcAgOwSE4BIfgEByCQ3AIDgkOwaGBLZfLtn333kao03azNjnkWBEcGhnHdrO2EepcOEwOOVY0BIeTRZ0zxeSQY0UDcThZ1GFgcqjfsWJ4GBvuHMq6kBoexsaxycEHGY4VZf2cw/AwNo5NDj4ql/GfY4WPmmW4c2jAcyuGR7Vjo9fk4KNOGX2PFT4qlNH0/6XDL3/dxeWVna2BRc6F1AipR0bO/1b4qERG5u+yd8TMnsXQn3MYIfOWkTk5jJDZsxgBByJzZTEajs4DoiS6ifFxUDIbE2fEcfBBgxIFxG5/AV8KFe3Qht6nAAAAAElFTkSuQmCC",
+      "type": "image/png",
+      "isSquare": false,
+      "isPng": true,
+      "isWebp": false,
+      "isJpg": false,
+      "width": 0,
+      "is512x512": false,
+      "is256x256": false,
+      "is192x192": false
+    }
+  ]
+}
