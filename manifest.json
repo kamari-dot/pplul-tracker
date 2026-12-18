@@ -1,0 +1,27 @@
+{
+  "name": "سنتي التدريبية — PPLUL",
+  "short_name": "PPLUL",
+  "description": "تطبيق عربي لمتابعة تمارين القوة وكمال الأجسام بنظام PPLUL على مدار 52 أسبوعاً.",
+  "lang": "ar",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#090b0f",
+  "theme_color": "#090b0f",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
